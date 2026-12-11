@@ -1,5 +1,7 @@
 # es-localization — Spanish game localization patch skill
 
+> A combined edition that covers all 13 languages, with any of them as the source or the target, is at [game-localization-skill](https://github.com/higesho/game-localization-skill). Overview of all editions: https://higesho.github.io/ja/skills/
+
 A guide for building Spanish translation patches for English PC games, written as a Claude skill (`SKILL.md` plus reference files). It covers Spain Spanish (es-ES) and Latin American Spanish (es-419) equally, with notes on Mexican usage and Rioplatense voseo.
 
 It is derived from [jp-localization-skill](https://github.com/higesho/jp-localization-skill), which collects the techniques, decisions and pitfalls from localizing about 100 English PC games into Japanese, from DOS/DOSBox titles to native Windows games and newer engines (Unity, Unreal, Infinity Engine EE, Electron and others). The engine-level parts (finding text, injection, test harnesses, release checks) carry over directly. Encoding, fonts, layout and grammar have been rewritten for Spanish: accented letters, ñ and the opening marks ¿ ¡, 20–30% text expansion, gender/number agreement, al/del and "el hacha" in runtime-assembled text, es-ES/es-419 differences, and address forms (tú/usted, vosotros/ustedes, vos).
